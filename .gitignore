@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+
+# Local user database (keeps credentials & 2FA keys private)
+users.txt
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml

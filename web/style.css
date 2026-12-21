@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f4f4;
+  color: #111;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.box {
+  width: 100%;
+  max-width: 380px;
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.brand h1 {
+  font-size: 22px;
+}
+
+.brand p {
+  font-size: 13px;
+  color: #666;
+}
+
+.icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 10px;
+  background: #111;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.icon.round {
+  border-radius: 50%;
+}
+
+.icon svg {
+  width: 22px;
+  height: 22px;
+  fill: #fff;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card h2 {
+  text-align: center;
+  margin-bottom: 14px;
+  font-size: 18px;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: #eee;
+  padding: 4px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.tab {
+  border: 0;
+  background: none;
+  padding: 7px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+}
+
+.tab.on {
+  background: #111;
+  color: #fff;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: #444;
+  margin: 12px 0 5px;
+}
+
+label small {
+  color: #777;
+  font-weight: 400;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #111;
+}
+
+.otp {
+  text-align: center;
+  font-size: 20px;
+  letter-spacing: 8px;
+  font-family: monospace;
+  font-weight: 700;
+}
+
+.key-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px dashed #888;
+  border-radius: 7px;
+  padding: 8px 10px;
+  background: #fafafa;
+}
+
+.key-row code {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.copy {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.copy svg {
+  width: 18px;
+  height: 18px;
+  fill: #111;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px;
+  background: #111;
+  color: #fff;
+  border: 0;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+.msg {
+  padding: 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  margin-bottom: 12px;
+  border: 1px solid #111;
+  background: #fff;
+}
+
+.msg.err {
+  background: #111;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px 4px;
+  border-bottom: 1px solid #eee;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #eee;
+}
+
+.hide {
+  display: none;
+}
