@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShieldAuth — Simple 2FA Login System
 
 ![Java](https://img.shields.io/badge/Java-JDK%2011%2B-000000?style=flat&logo=openjdk&logoColor=white)
@@ -131,3 +132,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Mahadevaprasad M**  
 GitHub: [@Mahadevaprasad-M](https://github.com/Mahadevaprasad-M)
+=======
+# ShieldAuth-2FA
+A lightweight, zero-dependency Java &amp; Vanilla Web login system featuring SHA-256 password hashing and real Google Authenticator (TOTP) 2FA.
+>>>>>>> 9faa4d7088278149dfc5d79199cbf5b7bd1c1c71
