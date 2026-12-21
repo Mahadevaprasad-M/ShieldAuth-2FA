@@ -76,7 +76,7 @@ Login2FA/
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/Mahadevaprasad-M/ShieldAuth-2FA.git](https://github.com/Mahadevaprasad-M/ShieldAuth-2FA.git)
+   git clone https://github.com/Mahadevaprasad-M/ShieldAuth-2FA.git
    cd ShieldAuth-2FA
    ```
 
